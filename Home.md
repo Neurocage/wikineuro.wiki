@@ -19,22 +19,14 @@ By keeping these standards consistent, we:
 - [Commit Message Guidelines](Git-Standards#%EF%B8%8F-commit-message-guidelines)
 
 ### 💻 Code Style & Formatting
-- [Python Code Style](./code-style/python.md)
-- [JavaScript Style Guide](./code-style/javascript.md)
-- [Naming Conventions](./code-style/naming.md)
+- Flake8
 
 ### 🧪 Testing & Quality Assurance
-- [Writing and Running Tests](./testing.md)
-- [Test Coverage Expectations](./testing.md#coverage)
+- Writing and Running Tests
 
 ### 🚀 Deployment & CI/CD
-- [CI/CD Pipeline Overview](./deployment.md)
-- [Environment Setup & Secrets Handling](./deployment.md#env-setup)
+- CI/CD Pipeline Overview
 
-### 🛡 Security Practices
-- [Managing Secrets](./security.md)
-- [Access Control](./security.md#access)
-
-### 📝 Documentation Guidelines
-- [Docstrings & Code Comments](./docs-guidelines.md)
-- [How to Update This Wiki](./docs-guidelines.md#contributing)
+### Command guideans
+- journalctl
+- services
