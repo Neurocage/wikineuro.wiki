@@ -131,11 +131,3 @@ pre-commit install
 ```
 
 Now Flake8 runs automatically before every commit!
-
----
-
-## 🤝 Contributing
-
-Have a custom rule suggestion or issue with a false positive?  
-Bring it up with the team or add it to the `.flake8` config with a short explanation.
-```
