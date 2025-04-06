@@ -19,7 +19,7 @@ By keeping these standards consistent, we:
 - [Commit Message Guidelines](Git-Standards#%EF%B8%8F-commit-message-guidelines)
 
 ### 💻 Code Style & Formatting
-- Flake8
+- [Flake8](Flake8)
 
 ### 🧪 Testing & Quality Assurance
 - Writing and Running Tests
