@@ -15,7 +15,7 @@ By keeping these standards consistent, we:
 ## 📚 What You'll Find Here
 
 ### 🔧 Git & Version Control
-- [Branch Naming Conventions](./git-standards.md#branch-naming)
+- [Branch Naming Conventions](Git Standards#branch-naming)
 - [Commit Message Guidelines](./git-standards.md#commit-messages)
 - [Pull Request Process](./git-standards.md#pull-requests)
 
